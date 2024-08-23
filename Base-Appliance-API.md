@@ -112,7 +112,7 @@ Get appliance directory items in specified path.
 * **404 Not Found** - No appliance is connected at the moment or device does not support dir listing functionality.
 ### Body
 * `result`: **number** - Fs operation result.
-Optional fields, only present if fs operation succeded.
+### Optional fields, only present if fs operation succeded.
 * `item`: **object** - Item system item structure.
 * * `size`: **number** - Item size in bytes.
 * * `fts`: **number** - Item time stamp in esDT format.
