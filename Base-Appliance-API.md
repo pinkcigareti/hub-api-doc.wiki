@@ -1,7 +1,4 @@
-# Base Appliance API
-
-
-## `/api/{{ver}}/appliance/firmware-id`
+# `/api/{{ver}}/appliance/firmware-id`
 
 ## Description
 
@@ -46,7 +43,7 @@ Get appliance firmware id.
 }
 ```
 
-## `/api/{{ver}}/appliance/power_status`
+# `/api/{{ver}}/appliance/power_status`
 
 ## Description
 
